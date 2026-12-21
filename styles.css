@@ -203,7 +203,8 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 .site-nav a[aria-current="page"] { color: var(--white); border-bottom-color: var(--gold); }
 
 @media (max-width: 40rem) {
-  .site-header .wrap { padding-block: 0.6rem; }
+  html { scroll-padding-top: 7.25rem; }
+  .site-header .wrap { padding-block: 0.6rem; justify-content: center; }
   .brand-badge { height: 2.6rem; }
   .brand-name { height: 1.3rem; }
   .site-nav { width: 100%; }
@@ -233,16 +234,15 @@ p { margin: 0 0 1em; max-width: var(--measure); }
   top: 0;
   left: -2%;
   height: 112%;
-  width: auto;
-  max-width: 42%;
+  width: 40%;
   transform-origin: 0 0;
   animation: swirl-tl 24s ease-in-out infinite alternate;
 }
 .swirl--br {
   right: -2%;
   bottom: -6%;
-  height: 56%;
-  width: auto;
+  height: 60%;
+  width: 21%;
   transform-origin: 100% 100%;
   animation: swirl-br 19s ease-in-out infinite alternate;
 }
@@ -265,8 +265,8 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 .hero .breadcrumb { margin-inline: auto; }
 
 @media (max-width: 40rem) {
-  .swirl--tl { height: 70%; max-width: 60%; }
-  .swirl--br { height: 40%; }
+  .swirl--tl { width: 72%; height: 112%; }
+  .swirl--br { width: 42%; height: 44%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
