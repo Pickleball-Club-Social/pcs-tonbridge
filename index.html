@@ -1,382 +1,440 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tonbridge Pickleball Club - Social, Fun & Welcoming Sessions</title>
-    <!-- SEO Optimization: Meta Description -->
-    <meta name="description" content="Join Tonbridge Pickleball Club for social, fun, and welcoming pickleball sessions in Tonbridge. All skill levels are welcome to play every Thursday evening.">
-    <!-- Favicon - You might want to replace this with a custom one -->
-    <link rel="icon" href="favicon.png" type="image/x-icon">
-    <!-- Tailwind CSS CDN and Custom Configuration -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        // Custom Tailwind CSS configuration to extend default colors
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'dark-purple': '#3b2b5a',       // Main background
-                        'medium-purple': '#523c7e',     // Lighter section backgrounds
-                        'accent-yellow': '#f6c64a',     // Buttons and accents
-                        'light-purple': '#6a4e9b',      // A slightly lighter shade for elements within medium-purple sections
-                        'text-dark': '#333333',         // Dark text for yellow buttons (still needed for contrast)
-                    }
-                }
-            }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pickleball Club in Tonbridge, Kent | Tonbridge Pickleball Club</title>
+  <meta name="description" content="Friendly pickleball club in Kent for Tonbridge and Tunbridge Wells. Coached Thursday club nights, Wednesday intermediate play and league teams. All levels welcome.">
+  <link rel="canonical" href="https://tonbridgepickleball.club/">
+  <meta name="theme-color" content="#523c7d">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tonbridge Pickleball Club">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Pickleball Club in Tonbridge, Kent | Tonbridge Pickleball Club">
+  <meta property="og:description" content="Friendly pickleball club in Kent for Tonbridge and Tunbridge Wells. Coached Thursday club nights, Wednesday intermediate play and league teams. All levels welcome.">
+  <meta property="og:url" content="https://tonbridgepickleball.club/">
+  <meta property="og:image" content="https://tonbridgepickleball.club/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Members of Tonbridge Pickleball Club at a club night">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SportsClub",
+      "@id": "https://tonbridgepickleball.club/#club",
+      "name": "Tonbridge Pickleball Club",
+      "alternateName": "TPC",
+      "url": "https://tonbridgepickleball.club/",
+      "logo": "https://tonbridgepickleball.club/tpc-badge.svg",
+      "image": "https://tonbridgepickleball.club/og-image.jpg",
+      "description": "A social, welcoming pickleball club for Tonbridge, Tunbridge Wells and West Kent, with coach-led club nights, an intermediate session, league teams and a box league.",
+      "sport": "Pickleball",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Kent Pickleball Academy Ltd"
+      },
+      "foundingDate": "2024",
+      "email": "tonbridgepickleball@gmail.com",
+      "telephone": "+447575299928",
+      "priceRange": "£8.50–£12.50",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Tunbridge Wells Sports Centre, 210 St John's Road",
+        "addressLocality": "Tunbridge Wells",
+        "addressRegion": "Kent",
+        "postalCode": "TN4 9TX",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Tonbridge"
+        },
+        {
+          "@type": "Place",
+          "name": "Royal Tunbridge Wells"
+        },
+        {
+          "@type": "Place",
+          "name": "Southborough"
+        },
+        {
+          "@type": "Place",
+          "name": "West Kent"
         }
-    </script>
-    <!-- Google Fonts - Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <style>
-        /* Custom styles for Inter font and body background */
-        html {
-            scroll-behavior: smooth; /* Added for smooth scrolling */
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "https://schema.org/Wednesday",
+            "https://schema.org/Thursday"
+          ],
+          "opens": "19:30",
+          "closes": "21:00"
         }
-        body {
-            font-family: 'Inter', sans-serif;
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tonbridgepickleball.club/#website",
+      "url": "https://tonbridgepickleball.club/",
+      "name": "Tonbridge Pickleball Club",
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When do you play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every Wednesday and Thursday evening, 7:30–9pm. Wednesday is our intermediate session and Thursday is our club night for all levels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do you play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At Tunbridge Wells Sports Centre, 210 St John's Road, Tunbridge Wells TN4 9TX. Get directions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the club in Tonbridge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We're Tonbridge Pickleball Club, and our sessions are at Tunbridge Wells Sports Centre, a short drive from Tonbridge and Southborough. Players come from across West Kent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I've never played. Which session should I come to?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Thursday. Two of the four courts are Coach-Led Drills with Katie B, so it's the easiest way to pick up the basics and then join in with games."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is the Wednesday intermediate session for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Players who already know the rules and scoring and can keep a rally going, and want faster, more competitive doubles. It runs on two courts for up to 10 players. If you're not sure, ask Oli."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From January 2027, Social Play costs £8.50 for members and £10 for non-members. Coach-Led Drills cost £10.50 for members and £12.50 for non-members. See all prices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to be a member to play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Non-members are always welcome and pay the non-member rate. Membership is £15 a year and gets you cheaper sessions, the Club Pad app, new session formats, box league entry and the chance to play for our league teams. If you play regularly, it soon pays for itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I book?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All sessions are booked on Club Pad. Paying by bank transfer is free; paying instantly by card or through your banking app has a small processing fee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I borrow equipment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We have paddles for new players to borrow during sessions. Just bring indoor sports shoes and some water."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I play in a league?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if you're a club member. We have four teams in the Kent & East Sussex Pickleball League, and our members' box leagues start in early 2027. See leagues and events."
+          }
         }
-        /* Basic spinner for loading state */
-        .spinner {
-            border: 4px solid rgba(255, 255, 255, 0.3);
-            border-top: 4px solid #f6c64a;
-            border-radius: 50%;
-            width: 24px;
-            height: 24px;
-            animation: spin 1s linear infinite;
-        }
-        @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
-        /* Style for FAQ accordion */
-        .faq-question {
-            cursor: pointer;
-            padding: 1rem;
-            background-color: #523c7e; /* medium-purple */
-            border-radius: 0.5rem;
-            margin-bottom: 0.5rem;
-            transition: background-color 0.3s ease;
-        }
-        .faq-question:hover {
-            background-color: #6a4e9b; /* light-purple */
-        }
-        .faq-answer {
-            padding: 1rem;
-            background-color: #6a4e9b; /* light-purple */
-            border-radius: 0.5rem;
-            margin-top: -0.5rem; /* Overlap with question to remove gap */
-            margin-bottom: 0.5rem;
-            display: none; /* Hidden by default */
-        }
-        .faq-question.active + .faq-answer {
-            display: block;
-        }
-        .faq-question svg {
-            transition: transform 0.3s ease;
-        }
-        .faq-question.active svg {
-            transform: rotate(180deg);
-        }
-        /* Sticky header styles */
-        .sticky-header {
-            position: sticky;
-            top: 0;
-            z-index: 50; /* Ensure it stays on top of other content */
-        }
-    </style>
+      ]
+    }
+  ]
+}
+  </script>
 </head>
-<body class="bg-dark-purple text-white antialiased" id="top">
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img class="brand-badge" src="tpc-badge.svg" width="173" height="199" alt="">
+      <img class="brand-name" src="tpc-name.svg" width="480" height="108" alt="Tonbridge Pickleball Club">
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li><li><a href="sessions.html">Sessions</a></li><li><a href="compete.html">Leagues &amp; events</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
-    <!-- Header Section -->
-    <header class="bg-medium-purple shadow-lg py-2 px-6 md:px-12 sticky-header">
-        <div class="max-w-7xl mx-auto flex flex-row justify-between items-center">
-            <h1 class="text-lg md:text-xl font-extrabold text-white flex flex-row items-center gap-4 md:mb-0">
-                <img src="logo-tonbridge-pickleball-badge.svg" alt="Tonbridge Pickleball Club Logo Badge" width="51px" />
-                <a href="#top" class="invisible md:visible w-1 md:w-auto">Tonbridge Pickleball Club</a>
-            </h1>
-            <nav>
-                <ul class="flex space-x-4 md:space-x-8">
-                    <li><a href="#about" class="text-md font-bold text-accent-yellow hover:text-yellow-400 transition duration-300">About us</a></li>
-                    <li><a href="#sessions" class="text-md font-bold text-accent-yellow hover:text-yellow-400 transition duration-300">Sessions</a></li>
-                    <li><a href="#contact" class="text-md font-bold text-accent-yellow hover:text-yellow-400 transition duration-300">Contact</a></li>
-                </ul>
-            </nav>
+<main id="main">
+<section class="hero">
+  <div class="swirls" aria-hidden="true">
+    <svg class="swirl swirl--tl" viewBox="0 0 400 460" preserveAspectRatio="xMinYMin meet" focusable="false"><path d="M0 0H392C346 88 252 168 150 196C68 218 36 306 52 460H0Z"/></svg>
+    <svg class="swirl swirl--br" viewBox="0 0 170 250" preserveAspectRatio="xMaxYMax meet" focusable="false"><path d="M170 4C140 30 102 46 66 60C20 80-4 130 10 182C18 210 30 234 40 250H170Z"/></svg>
+  </div>
+  <div class="wrap">
+    <h1>Friendly pickleball in Tonbridge</h1>
+    <p class="lead">A welcoming West Kent club for every level, from first-timers to league players. Come and play with us on Wednesday and Thursday evenings.</p>
+    <div class="btn-row">
+      <a class="btn btn--gold" href="sessions.html">See session times</a>
+      <a class="btn btn--ghost" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<div class="photo-band">
+  <img src="hero-tpc.webp" srcset="hero-tpc-1280.webp 1280w, hero-tpc.webp 2576w" sizes="100vw" width="2576" height="966" alt="Around twenty members of Tonbridge Pickleball Club with their paddles on court at a club night" fetchpriority="high">
+</div>
+
+<section class="section" aria-labelledby="week-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="week-title">Pickleball twice a week</h2>
+      <p class="lead">Both sessions run 7:30–9pm at Tunbridge Wells Sports Centre, TN4 9TX.</p>
+    </div>
+    <div class="week">
+      <article class="day">
+        <h3>Wednesday</h3>
+        <p class="session-name">Intermediate Social Play</p>
+        <p class="time numeric">7:30–9pm</p>
+        <p class="meta">2 courts, up to 10 players</p>
+        <p>Social Play for players who already know the rules and want faster, more competitive rallies.</p>
+      </article>
+      <article class="day">
+        <h3>Thursday</h3>
+        <p class="session-name">Drills and Social Play, all levels</p>
+        <p class="time numeric">7:30–9pm</p>
+        <p class="meta">4 courts, 16–20 players</p>
+        <p>Two courts of Coach-Led Drills with Katie B and two courts of Social Play. The best night to start if you're new.</p>
+      </article>
+    </div>
+    <div class="btn-row"><a class="btn btn--ghost" href="sessions.html">Full session details and what to bring</a></div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="about-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head"><h2 id="about-title">About the club</h2></div>
+    <div class="split">
+      <div class="panel story">
+        <img src="photo-collage-tpc-1.webp" alt="Tonbridge Pickleball Club members in club kit" loading="lazy">
+        <h3>Community and fun</h3>
+        <p>Tonbridge Pickleball Club is all about bringing people together for a great time. We're a social, fun and welcoming group for anyone who loves pickleball or wants to learn.</p>
+        <p>Thursday nights mix Coach-Led Drills, run by Katie B, with Social Play, so you pick up new skills and tactics while getting plenty of time on court.</p>
+      </div>
+      <div class="panel story">
+        <img src="photo-collage-tpc-2.webp" alt="Five Tonbridge Pickleball Club members in club shirts on the indoor courts" loading="lazy">
+        <h3>Play and progress</h3>
+        <p>We now have four teams in the <a href="https://www.pickleballengland.org/kespl/">Kent &amp; East Sussex Pickleball League</a>, play matches against neighbouring clubs, and launch members' box leagues in early 2027.</p>
+        <p>Whether you want to stay active, keep fit or get competitive, you'll find doubles (and the occasional singles) at the right level. We welcome people of all ages and backgrounds.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="photos-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="photos-title">Life at the club</h2>
+      <p class="lead">Club nights, league matches and tournaments around the country.</p>
+    </div>
+    <div class="gallery">
+      <figure class="feature"><img src="photos/tpc-members-with-paddles.webp" alt="Five members in club kit holding their paddles in front of a green court curtain" loading="lazy"></figure>
+      <figure class="tall"><img src="photos/tpc-doubles-rally.webp" alt="A Tonbridge player in the purple club shirt moving for the ball during a doubles rally" loading="lazy"></figure>
+      <figure class="tall"><img src="photos/tpc-exeter-tournament.webp" alt="Two Tonbridge players with their paddles at the Exeter Pickleball Club tournament" loading="lazy"></figure>
+      <figure class="tall"><img src="photos/tpc-players-at-net.webp" alt="Four players with paddles standing by the net on an indoor pickleball court" loading="lazy"></figure>
+      <figure class="tall"><img src="photos/tpc-match-day-four.webp" alt="Four Tonbridge players in club shirts smiling together on match day" loading="lazy"></figure>
+      <figure><img src="photos/tpc-members-club-shirts.webp" alt="Four members in the club T-shirt and playing shirt on court" loading="lazy"></figure>
+      <figure><img src="photos/tpc-new-members.webp" alt="Four smiling players on court after a session" loading="lazy"></figure>
+      <figure class="wide"><img src="photos/tpc-tournament-break.webp" alt="Club members relaxing courtside between matches at a tournament" loading="lazy"></figure>
+      <figure class="tall"><img src="photos/tpc-two-members.webp" alt="Two members in Tonbridge Pickleball Club shirts with arms round each other" loading="lazy"></figure>
+      <figure class="tall"><img src="photos/tpc-social-play-group.webp" alt="Six players at a social session holding up a bright orange paddle" loading="lazy"></figure>
+      <figure class="feature"><img src="photos/tpc-league-team.webp" alt="Seven members of a Tonbridge league team lined up arm in arm" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="next-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="next-title">Coming up in 2027</h2>
+      <p class="lead">More ways to play, compete and improve.</p>
+    </div>
+    <ul class="whats-on">
+      <li>
+        <p class="when numeric">From early 2027</p>
+        <div><h3>Members' box leagues</h3><p>Small groups of players at a similar level play each other over a set period, then move up or down a box. More news to follow.</p></div>
+      </li>
+      <li>
+        <p class="when numeric">This season</p>
+        <div><h3>Four league teams</h3><p>We've grown from three to four teams in the Kent &amp; East Sussex Pickleball League, so there's more room to represent the club.</p></div>
+      </li>
+      <li>
+        <p class="when numeric">From January</p>
+        <div><h3>New session formats</h3><p>Popcorn, Scramble, Gauntlet, Claim the Throne and Mini Tournament, for club members.</p></div>
+      </li>
+      <li>
+        <p class="when numeric">Through 2027</p>
+        <div><h3>Coaching clinics</h3><p>Focused coaching sessions on specific parts of your game, on top of the Thursday drills.</p></div>
+      </li>
+    </ul>
+    <div class="btn-row"><a class="btn btn--ghost" href="compete.html">Leagues, box league and events</a></div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="joinsteps-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head"><h2 id="joinsteps-title">How to join</h2></div>
+    <ol class="steps">
+      <li><strong>Message us to join</strong><p><a href="https://wa.me/447575299928">Send Oli a WhatsApp</a> and he'll add you to the club group, where we share news, sessions and events.</p></li>
+      <li><strong>Book a session</strong><p>Sign up on Club Pad and book the session you want.</p></li>
+      <li><strong>Become a member</strong><p>Optional, £15 a year, for cheaper sessions and more ways to play.</p></li>
+      <li><strong>Come and play</strong><p>Bring indoor shoes and water. We'll lend you a paddle.</p></li>
+    </ol>
+    <div class="panel" style="margin-top:1.75rem">
+      <h3>Membership</h3>
+      <div class="membership">
+        <div>
+          <p class="fee-figure numeric">£15<span> a year</span></p>
+          <p class="fee-note">Club membership, from January 2027</p>
+          <p>If you play regularly, membership soon pays for itself. Non-members are still welcome at every session at the non-member rate.</p>
         </div>
-    </header>
+        <ul class="ticks">
+          <li>Cheaper booking for all club sessions, including Social Play and Coach-Led Drills</li>
+          <li>The Club Pad app, to track your results and see how your game is improving</li>
+          <li>New session formats: Popcorn, Scramble, Gauntlet, Claim the Throne and Mini Tournament</li>
+          <li>Entry to our new box leagues</li>
+          <li>The chance to represent Tonbridge in the Kent &amp; East Sussex league and other tournaments</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:1.25rem">
+      <h3>Prices</h3>
+      <table class="prices">
+        <caption>Session prices from January 2027</caption>
+        <thead><tr><th scope="col">Session</th><th scope="col">Members</th><th scope="col">Non-members</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Social Play<span>Wednesday and Thursday</span></th><td class="numeric">£8.50</td><td class="numeric">£10.00</td></tr>
+          <tr><th scope="row">Coach-Led Drills<span>Thursday</span></th><td class="numeric">£10.50</td><td class="numeric">£12.50</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Booking:</strong> all sessions and memberships are booked on <a href="https://my.clubpad.app/">Club Pad</a>. Once you've joined the club, we'll send you an invite link and simple joining instructions.</p>
+      <p class="muted">Paying by bank transfer is free. Paying instantly by card or through your banking app has a small fee to cover processing.</p>
+    </div>
+  </div>
+</section>
 
-    <!-- Hero Section -->
-    <section class="relative bg-medium-purple text-white py-20 md:py-32 overflow-hidden rounded-b-xl shadow-inner">
-        <div class="absolute inset-0 z-0 opacity-10">
-            <!-- Pickleball pattern for visual interest (uniform dots) -->
-            <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                    <pattern id="pickleballPattern" width="10" height="10" patternUnits="userSpaceOnUse">
-                        <!-- A single dot for the pattern unit -->
-                        <circle cx="5" cy="5" r="0.5" fill="white"/>
-                    </pattern>
-                </defs>
-                <rect width="100%" height="100%" fill="url(#pickleballPattern)" />
-            </svg>
-        </div>
-        <div class="max-w-4xl mx-auto text-center relative z-10 px-4">
-            <h2 class="text-4xl md:text-6xl font-bold leading-tight mb-6 animate-fade-in-down text-white">
-                Social, fun & welcoming pickleball in Tonbridge
-            </h2>
-            <p class="text-lg md:text-xl mb-10 opacity-0 animate-fade-in-up" style="animation-delay: 0.5s;">
-                Join our vibrant community and discover the joy of pickleball!
-            </p>
-            <a href="#sessions" class="bg-accent-yellow text-dark-purple hover:bg-yellow-400 font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 ease-in-out transform hover:scale-105 opacity-0 animate-fade-in-up" style="animation-delay: 1s;">
-                Come join us!
-            </a>
-        </div>
-    </section>
+<section class="section" aria-labelledby="quotes-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head"><h2 id="quotes-title">What our members say</h2></div>
+    <div class="quotes">
+      <figure><blockquote><p>The Tonbridge Pickleball Club is fantastic! Everyone is so friendly and welcoming, and the sessions are always a blast. Highly recommend!</p></blockquote><figcaption>Amanda R</figcaption></figure>
+      <figure><blockquote><p>I love playing events and feel so proud representing Tonbridge now that we've got our new kits!</p></blockquote><figcaption>Adi VA</figcaption></figure>
+      <figure><blockquote><p>Really loving the king of the court games we play as everyone gets to mix in and play each other.</p></blockquote><figcaption>Pete B</figcaption></figure>
+      <figure><blockquote><p>Great fun and a good workout! The Weald School venue is perfect with its great lighting and plenty of space for everyone to play.</p></blockquote><figcaption>Jacqui G</figcaption></figure>
+    </div>
+  </div>
+</section>
 
-    <section class="relative w-full h-96 md:h-auto overflow-hidden">
-    <img src="photo-hero-tonbridge-pickleball-group.jpg" class="object-cover object-center w-full h-full" />
-    </section>
+<section class="section" id="faq" aria-labelledby="faq-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head"><h2 id="faq-title">Frequently asked questions</h2></div>
+    <div class="faq">
+<details><summary>When do you play?</summary><div><p>Every Wednesday and Thursday evening, 7:30–9pm. Wednesday is our intermediate session and Thursday is our club night for all levels.</p></div></details>
+<details><summary>Where do you play?</summary><div><p>At Tunbridge Wells Sports Centre, 210 St John's Road, Tunbridge Wells TN4 9TX. <a href="https://www.google.com/maps/search/?api=1&amp;query=Tunbridge+Wells+Sports+Centre+St+John%27s+Road+TN4+9TX">Get directions</a>.</p></div></details>
+<details><summary>Is the club in Tonbridge?</summary><div><p>We're Tonbridge Pickleball Club, and our sessions are at Tunbridge Wells Sports Centre, a short drive from Tonbridge and Southborough. Players come from across West Kent.</p></div></details>
+<details><summary>I've never played. Which session should I come to?</summary><div><p>Thursday. Two of the four courts are Coach-Led Drills with Katie B, so it's the easiest way to pick up the basics and then join in with games.</p></div></details>
+<details><summary>Who is the Wednesday intermediate session for?</summary><div><p>Players who already know the rules and scoring and can keep a rally going, and want faster, more competitive doubles. It runs on two courts for up to 10 players. If you're not sure, ask Oli.</p></div></details>
+<details><summary>How much does it cost?</summary><div><p>From January 2027, Social Play costs £8.50 for members and £10 for non-members. Coach-Led Drills cost £10.50 for members and £12.50 for non-members. <a href="sessions.html#prices">See all prices</a>.</p></div></details>
+<details><summary>Do I need to be a member to play?</summary><div><p>No. Non-members are always welcome and pay the non-member rate. Membership is £15 a year and gets you cheaper sessions, the Club Pad app, new session formats, box league entry and the chance to play for our league teams. If you play regularly, it soon pays for itself.</p></div></details>
+<details><summary>How do I book?</summary><div><p>All sessions are booked on <a href="https://my.clubpad.app/">Club Pad</a>. Paying by bank transfer is free; paying instantly by card or through your banking app has a small processing fee.</p></div></details>
+<details><summary>Can I borrow equipment?</summary><div><p>Yes. We have paddles for new players to borrow during sessions. Just bring indoor sports shoes and some water.</p></div></details>
+<details><summary>Can I play in a league?</summary><div><p>Yes, if you're a club member. We have four teams in the Kent &amp; East Sussex Pickleball League, and our members' box leagues start in early 2027. See <a href="compete.html">leagues and events</a>.</p></div></details>
+    </div>
+  </div>
+</section>
+</main>
 
-    <!-- About Us Section -->
-    <section id="about" class="pt-32 px-6 mt-8 max-w-7xl mx-auto">
-        <div class="max-w-7xl mx-auto">
-            <h3 class="text-3xl md:text-4xl font-bold text-white mb-8 text-center">About our club</h3>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 text-lg leading-relaxed">
-                <div class="bg-medium-purple p-8 md:p-12 rounded-lg shadow-md">
-                    <h4 class="text-2xl font-semibold text-white mb-4">Community & fun</h4>
-                    <img src="photo-collage-tpc-1.jpg" alt="Members of Tonbridge Pickleball Club  playing Pickleball" width="100%" class="mb-6 rounded-md" />
-                    <p class="mb-4">
-                        Tonbridge Pickleball Club is all about bringing people together for a great time. We're a social, fun, and incredibly welcoming group for anyone who loves or wants to learn pickleball.
-                    </p>
-                    <p>
-                        Our club evenings are a mix of coach-led drills (Oli is Pickleball England qualified) and games, designed to help you learn new pickleball skills and strategies, but most importantly, enjoy the game!
-                    </p>
-                </div>
-                <div class="bg-medium-purple p-8 md:p-12 rounded-lg shadow-md">
-                    <h4 class="text-2xl font-semibold text-white mb-4">Play & progress</h4>
-                    <img src="photo-collage-tpc-2.jpg" alt="Members of Tonbridge Pickleball Club  playing Pickleball" width="100%" class="mb-6 rounded-md" />
-                    <p class="mb-4">
-                        While we love our club sessions, we also offer competitive opportunities. We currently have three teams within the <a class="underline hover:no-underline" href="https://www.pickleballengland.org/kespl/">Kent and Sussex Pickleball league</a> and actively pursue matches with neighboring clubs.
-                    </p>
-                    <p>
-                        Whether you're looking to stay active, keep fit, or master the sport, our club provides a fantastic environment for both doubles and occasional singles play. We welcome individuals of all ages, sexes, and backgrounds.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="join-band" aria-labelledby="join-title">
+  <div class="wrap">
+    <h2 id="join-title">Come and play pickleball with us</h2>
+    <p class="lead">Send Oli a quick message on WhatsApp and he'll add you to the club group, where we share sessions and events, and help you book your first game.</p>
+    <div class="btn-row">
+      <a class="btn btn--gold" href="https://wa.me/447575299928">Message us to join</a>
+      <a class="btn btn--ghost" href="mailto:tonbridgepickleball@gmail.com?subject=Joining%20Tonbridge%20Pickleball%20Club">Email the club</a>
+    </div>
+  </div>
+</section>
 
-    <!-- Sessions Section -->
-    <section id="sessions" class="pt-32 px-6 text-white rounded-xl mt-8 max-w-7xl mx-auto">
-        <div class="max-w-7xl mx-auto">
-            
-            <div class="bg-medium-purple text-white p-8 md:p-12 rounded-lg shadow-2xl">
-                <h3 class="text-3xl md:text-4xl font-bold text-white mb-8 text-center">Our sessions</h3>
-                <div class="md:flex md:flex-row items-center gap-8 mb-6">
-                    <div class="md:max-w-lg">
-                        <img src="photo-tunbridge-wells-sports-centre.jpg" width="100%" alt="Weald School Sports Hall" class="rounded-lg mb-6" />
-                    </div>
-                    <div>
-                        <p class="text-lg md:text-xl mb-6">
-                            <span class="font-bold">Date:</span> <br/>Every Thursday evening
-                        </p>
-                        <p class="text-lg md:text-xl mb-6">
-                            <span class="font-bold">Time:</span> <br/>7:30 PM - 9:30 PM
-                        </p>
-                        <p class="text-lg md:text-xl mb-6">
-                            <span class="font-bold">Venue:</span> <br/>Tunbridge Wells Sports Centre, 210 St John's Rd, Tunbridge Wells TN4 9TX
-                        </p>
-                    </div>
-                </div>
-                <p class="text-lg md:text-xl mb-6">
-                    <span class="font-bold">Playing time:</span> <br/>
-                    We have access to <span class="font-bold text-white">four dedicated pickleball courts</span>, allowing for up to 16-20 people. We normally have two courts for drills and coaching and two courts play king of the court and rotate games every 10 mins. Then we all come together for social games of doubles.
-                </p>
-                <p class="text-lg md:text-xl mb-8">
-                    <span class="font-bold">Costs:</span> <br/>
-                    Joining the club is <span class="font-bold text-white">free</span>! Members join our WhatsApp group (for keeping in touch), then register and pay upfront (£7-10) on Spond <span class="font-bold">for 2 hours of play</span>.
-                </p>
-                <a href="#contact" class="bg-accent-yellow text-dark-purple hover:bg-yellow-400 font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 ease-in-out transform hover:scale-105">
-                    Get in touch to join!
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Section -->
-    <section class="pt-32 px-6 mt-8 max-w-7xl mx-auto">
-        <div class="max-w-7xl mx-auto">
-            <h3 class="text-3xl md:text-4xl font-bold text-white mb-12 text-center">What our members say</h3>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Testimonial 1 -->
-                <div class="bg-medium-purple p-6 rounded-lg shadow-md">
-                    <p class="italic text-white mb-4">
-                        "The Tonbridge Pickleball Club is fantastic! Everyone is so friendly and welcoming, and the sessions are always a blast. Highly recommend!"
-                    </p>
-                    <p class="font-semibold text-white">- Amanda R</p>
-                </div>
-                <!-- Testimonial 2 -->
-                <div class="bg-medium-purple p-6 rounded-lg shadow-md">
-                    <p class="italic text-white mb-4">
-                        "I love playing events and feel so proud representing Tonbridge now that we've got our new kits!"
-                    </p>
-                    <p class="font-semibold text-white">- Adi VA</p>
-                </div>
-                <!-- Testimonial 2 -->
-                <div class="bg-medium-purple p-6 rounded-lg shadow-md">
-                    <p class="italic text-white mb-4">
-                        "Really loving the king of the court games we play as everyone gets to mix in and play each other."
-                    </p>
-                    <p class="font-semibold text-white">- Pete B</p>
-                </div>
-                <!-- Testimonial 2 -->
-                <div class="bg-medium-purple p-6 rounded-lg shadow-md">
-                    <p class="italic text-white mb-4">
-                        "Great fun and a good workout! The Weald School venue is perfect with its great lighting and plenty of space for everyone to play."
-                    </p>
-                    <p class="font-semibold text-white">- Jacqui G</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ Section -->
-    <section id="faq" class="pt-32 px-6 text-white mt-8 max-w-7xl mx-auto">
-        <div class="max-w-3xl mx-auto text-center">
-            <h3 class="text-3xl md:text-4xl font-bold text-white mb-8">Frequently asked questions</h3>
-            <div class="text-left">
-                <!-- FAQ Item 1 -->
-                <div class="faq-question bg-medium-purple flex justify-between items-center">
-                    <h4 class="text-xl font-semibold">When do you play?</h4>
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </div>
-                <div class="faq-answer">
-                    <p>We play every Thursday evening from 7:30 to 9:30 PM.</p>
-                </div>
-
-                <!-- FAQ Item 2 -->
-                <div class="faq-question bg-medium-purple flex justify-between items-center">
-                    <h4 class="text-xl font-semibold">Where do you play?</h4>
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </div>
-                <div class="faq-answer">
-                    <p>Our venue is Tunbridge Wells Sports Centre, 210 St John's Rd, Tunbridge Wells TN4 9TX.</p>
-                </div>
-
-                <!-- FAQ Item 3 -->
-                <div class="faq-question bg-medium-purple flex justify-between items-center">
-                    <h4 class="text-xl font-semibold">How many people play regularly?</h4>
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </div>
-                <div class="faq-answer">
-                    <p>We have access to four dedicated pickleball courts, allowing for 16-20 participants and ensuring ample court time for everyone.</p>
-                </div>
-
-                <!-- FAQ Item 4 -->
-                <div class="faq-question bg-medium-purple flex justify-between items-center">
-                    <h4 class="text-xl font-semibold">Can I borrow equipment?</h4>
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </div>
-                <div class="faq-answer">
-                    <p>Yes, we have some equipment available for new players to borrow during sessions.</p>
-                </div>
-
-                <!-- FAQ Item 5 -->
-                <div class="faq-question bg-medium-purple flex justify-between items-center">
-                    <h4 class="text-xl font-semibold">What level do I need to play at?</h4>
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                </div>
-                <div class="faq-answer">
-                    <p>All ages, sexes, and backgrounds are welcome! We cater to all skill levels, from beginners to experienced players.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="pt-32 px-6 mb-8 max-w-7xl mx-auto">
-        <div class="py-16 md:py-24 px-12 bg-medium-purple text-white rounded-xl shadow-lg mx-auto text-center">
-            <h3 class="text-3xl md:text-4xl font-bold text-white mb-8">Get in touch</h3>
-            <p class="text-lg md:text-xl mb-8">
-                Have questions or ready to join the fun? Contact Oli for more information!
-            </p>
-            <div class="bg-medium-purple text-white p-8 rounded-lg flex flex-col items-center">
-                <p class="text-md md:text-xl font-semibold mb-4">
-                    <span>Email:</span> <a href="mailto:tonbridgepickleball@gmail.com" class="text-accent-yellow hover:underline">tonbridgepickleball@gmail.com</a>
-                </p>
-                <p class="text-md md:text-xl font-semibold mb-6">
-                    <span>Phone:</span> <a href="tel:+447575299928" class="text-accent-yellow hover:underline">+447575299928</a>
-                </p>
-                <p class="text-md md:text-xl mb-8">
-                    We look forward to hearing from you and seeing you on the court!
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer Section -->
-    <footer class="bg-dark-purple text-white py-8 px-6 md:px-12 text-center rounded-t-xl">
-        <div class="max-w-7xl mx-auto">
-            <p class="text-sm md:text-base mb-2">&copy; 2025 Tonbridge Pickleball Club. All rights reserved.</p>
-            <p class="text-sm md:text-base">Designed for the <span class="text-red-500">&hearts;</span> of Pickleball.</p>
-        </div>
-    </footer>
-
-    <!-- Simple CSS for animations -->
-    <style>
-        @keyframes fadeInDown {
-            from {
-                opacity: 0;
-                transform: translateY(-20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .animate-fade-in-down {
-            animation: fadeInDown 1s ease-out forwards;
-        }
-
-        .animate-fade-in-up {
-            animation: fadeInUp 1s ease-out forwards;
-        }
-    </style>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // Smooth scroll for anchor links
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    document.querySelector(this.getAttribute('href')).scrollIntoView({
-                        behavior: 'smooth'
-                    });
-                });
-            });
-
-            // FAQ Accordion functionality
-            const faqQuestions = document.querySelectorAll('.faq-question');
-            faqQuestions.forEach(question => {
-                question.addEventListener('click', () => {
-                    question.classList.toggle('active');
-                });
-            });
-        });
-    </script>
-
+<footer class="site-footer" id="contact">
+  <img class="footer-ghost" src="tpc-ghost.svg" width="103" height="192" alt="" aria-hidden="true">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img class="footer-badge" src="tpc-badge.svg" width="173" height="199" alt="">
+        <h2>Tonbridge Pickleball Club</h2>
+        <p>A social pickleball club for Tonbridge, Tunbridge Wells and West Kent. Founded in 2024.</p>
+      </div>
+      <div>
+        <h2>When and where</h2>
+        <ul>
+          <li>Wednesday, 7:30–9pm: intermediate Social Play</li>
+          <li>Thursday, 7:30–9pm: Coach-Led Drills and Social Play</li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Tunbridge+Wells+Sports+Centre+St+John%27s+Road+TN4+9TX">Tunbridge Wells Sports Centre, 210 St John's Road, TN4 9TX</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact Oli</h2>
+        <ul>
+          <li><a href="mailto:tonbridgepickleball@gmail.com">tonbridgepickleball@gmail.com</a></li>
+          <li><a href="tel:+447575299928">07575 299928</a></li>
+          <li><a href="https://wa.me/447575299928">WhatsApp Oli</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sessions.html">Pickleball sessions</a></li>
+          <li><a href="compete.html">Leagues, box league &amp; events</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="small">© Kent Pickleball Academy Ltd, trading as Tonbridge Pickleball Club. Designed for the love of pickleball.</p>
+  </div>
+</footer>
 </body>
 </html>
