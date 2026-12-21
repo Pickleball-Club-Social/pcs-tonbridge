@@ -1,0 +1,642 @@
+/* ==========================================================================
+   Tonbridge Pickleball Club — shared stylesheet
+   Palette kept from the existing site (club purple + ball gold).
+   Type: Outfit, the club's brand font, for everything.
+   ========================================================================== */
+
+:root {
+  --night: #3b2b5a;      /* page background */
+  --plum: #523c7d;       /* header, panels */
+  --plum-raised: #5e4790;
+  --lilac: #a897d6;      /* court lines, secondary text */
+  --mist: #ede8f8;       /* body text on purple */
+  --gold: #f6c64a;       /* the ball */
+  --gold-deep: #e9b630;
+  --ink: #241938;        /* text on gold */
+  --white: #ffffff;
+
+  --display: "Outfit", "Helvetica Neue", Arial, sans-serif;
+  --font: "Outfit", "Helvetica Neue", Arial, sans-serif;
+
+  --measure: 66ch;
+  --page: 72rem;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --radius-lg: 1.75rem;
+  --radius-sm: 0.75rem;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--night);
+  color: var(--mist);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  font-weight: 400;
+  text-rendering: optimizeLegibility;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--gold); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  background: var(--gold);
+  color: var(--ink);
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+}
+.skip-link:focus { top: 1rem; }
+
+/* ---------- Type ---------- */
+
+h1, h2, h3, h4 {
+  font-family: var(--display);
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  margin: 0 0 0.6em;
+  text-wrap: balance;
+}
+
+h1 { font-size: clamp(2.3rem, 1.5rem + 3.6vw, 4.1rem); }
+h2 { font-size: clamp(1.85rem, 1.35rem + 2.2vw, 2.85rem); }
+h3 { font-size: clamp(1.3rem, 1.15rem + 0.6vw, 1.6rem); line-height: 1.15; }
+h4 { font-size: 1.125rem; line-height: 1.25; }
+
+p { margin: 0 0 1em; max-width: var(--measure); }
+
+.lead {
+  font-size: clamp(1.125rem, 1.05rem + 0.4vw, 1.3rem);
+  line-height: 1.55;
+  color: var(--mist);
+}
+
+.muted { color: var(--lilac); }
+
+.numeric {
+  font-family: var(--display);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+/* ---------- Layout ---------- */
+
+.wrap {
+  width: min(100% - 2 * var(--gutter), var(--page));
+  margin-inline: auto;
+}
+
+.section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
+.section--tight { padding-block: clamp(2.5rem, 5vw, 4rem); }
+
+.section-head { margin-bottom: clamp(1.75rem, 4vw, 2.75rem); }
+.section-head p { color: var(--mist); }
+
+.split {
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  align-items: start;
+}
+
+.panel {
+  background: var(--plum);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.5rem;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  line-height: 1.2;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.btn--gold { background: var(--gold); color: var(--ink); }
+.btn--gold:hover { background: var(--gold-deep); }
+.btn--ghost { color: var(--white); box-shadow: inset 0 0 0 2px var(--lilac); }
+.btn--ghost:hover { box-shadow: inset 0 0 0 2px var(--white); }
+.btn:active { transform: translateY(1px); }
+
+.btn-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+
+/* ---------- Header ---------- */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(82, 60, 125, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 1px 0 rgba(168, 151, 214, 0.18);
+}
+
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 4.5rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.125rem;
+  line-height: 1.1;
+}
+.brand-badge { height: 3.1rem; width: auto; flex: none; }
+.brand-name { height: 1.55rem; width: auto; }
+
+.site-nav ul {
+  display: flex;
+  gap: clamp(0.9rem, 2.5vw, 2rem);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.site-nav a {
+  color: var(--gold);
+  text-decoration: none;
+  font-weight: 600;
+  padding-block: 0.4rem;
+  border-bottom: 2px solid transparent;
+}
+.site-nav a:hover { border-bottom-color: var(--gold); }
+.site-nav a[aria-current="page"] { color: var(--white); border-bottom-color: var(--gold); }
+
+@media (max-width: 40rem) {
+  .site-header .wrap { padding-block: 0.6rem; }
+  .brand-badge { height: 2.6rem; }
+  .brand-name { height: 1.3rem; }
+  .site-nav { width: 100%; }
+  .site-nav ul { justify-content: space-between; gap: 0.5rem; }
+  .site-nav a { font-size: 0.95rem; }
+}
+
+/* ==========================================================================
+   Hero + organic swirls
+   Two soft lilac shapes sweep in from the top-left and bottom-right corners,
+   as on the club's banners. They move very slowly; nothing reacts to the
+   mouse. Pure CSS, and it holds still for visitors who prefer less motion.
+   ========================================================================== */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background-color: var(--plum);
+  padding-block: clamp(5rem, 13vw, 9rem) clamp(5.5rem, 13vw, 9rem);
+}
+.hero--short { padding-block: clamp(3.5rem, 8vw, 5.5rem) clamp(4rem, 8vw, 5.5rem); }
+
+.swirls { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.swirl { position: absolute; fill: #65499c; }
+.swirl--tl {
+  top: 0;
+  left: -2%;
+  height: 112%;
+  width: auto;
+  max-width: 42%;
+  transform-origin: 0 0;
+  animation: swirl-tl 24s ease-in-out infinite alternate;
+}
+.swirl--br {
+  right: -2%;
+  bottom: -6%;
+  height: 56%;
+  width: auto;
+  transform-origin: 100% 100%;
+  animation: swirl-br 19s ease-in-out infinite alternate;
+}
+
+
+@keyframes swirl-tl {
+  from { transform: scale(1) rotate(0deg); }
+  to   { transform: scale(1.07) rotate(-2.5deg); }
+}
+@keyframes swirl-br {
+  from { transform: scale(1) rotate(0deg); }
+  to   { transform: scale(1.12) rotate(3deg); }
+}
+
+
+.hero .wrap { position: relative; z-index: 1; text-align: center; }
+.hero h1 { max-width: 14ch; margin-inline: auto; }
+.hero .lead { max-width: 36rem; margin-inline: auto; }
+.hero .btn-row { justify-content: center; }
+.hero .breadcrumb { margin-inline: auto; }
+
+@media (max-width: 40rem) {
+  .swirl--tl { height: 70%; max-width: 60%; }
+  .swirl--br { height: 40%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .swirl { animation: none; }
+}
+
+/* ---------- Photo band under the hero ----------
+   The photo already has the club's curved purple edges and badge built in,
+   matching --plum above and --night below. */
+
+.photo-band { background: linear-gradient(var(--plum) 50%, var(--night) 50%); }
+.photo-band img { width: 100%; height: auto; }
+
+@media (max-width: 40rem) {
+  .photo-band img { aspect-ratio: 16 / 9; object-fit: cover; }
+}
+
+/* ---------- Weekly schedule ---------- */
+
+.week {
+  display: grid;
+  gap: clamp(1rem, 3vw, 1.75rem);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+}
+
+.day {
+  background: var(--plum);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 4vw, 2.25rem);
+  display: flex;
+  flex-direction: column;
+}
+.day h2,
+.day h3 { margin-bottom: 0.15em; font-size: clamp(1.6rem, 1.3rem + 1.2vw, 2.2rem); }
+.day .session-name { color: var(--gold); font-weight: 700; margin-bottom: 1.25rem; }
+.day .time { font-size: clamp(2rem, 1.6rem + 1.6vw, 2.75rem); line-height: 1; color: var(--white); margin-bottom: 0.35rem; }
+.day .meta { color: var(--lilac); margin-bottom: 1.5rem; }
+.day > p:last-child { margin-bottom: 0; }
+
+/* ---------- Venue strip ---------- */
+
+.venue {
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  align-items: center;
+}
+.venue img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  background: var(--plum);
+}
+address { font-style: normal; font-size: 1.125rem; color: var(--white); margin-bottom: 1rem; }
+
+/* ---------- Two-column text with photo ---------- */
+
+.story h3 { margin-top: 0; }
+.story img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.5rem;
+  background: var(--plum-raised);
+}
+
+/* ---------- 2027 / competition list ---------- */
+
+.whats-on {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid rgba(168, 151, 214, 0.35);
+}
+.whats-on li {
+  display: grid;
+  grid-template-columns: minmax(8rem, 13rem) 1fr;
+  gap: 0.5rem 2rem;
+  padding-block: 1.5rem;
+  border-bottom: 1px solid rgba(168, 151, 214, 0.35);
+}
+.whats-on .when { color: var(--gold); font-size: 1.1rem; }
+.whats-on h3 { margin-bottom: 0.3em; }
+.whats-on p { margin-bottom: 0; }
+@media (max-width: 40rem) {
+  .whats-on li { grid-template-columns: 1fr; }
+}
+
+.team-count {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.team-count .big {
+  font-size: clamp(4.5rem, 3rem + 6vw, 7.5rem);
+  line-height: 0.85;
+  color: var(--gold);
+}
+.team-count .label { font-family: var(--display); font-weight: 800; color: var(--white); font-size: 1.25rem; line-height: 1.15; }
+
+/* ---------- Steps to join (a real sequence, so numbered) ---------- */
+
+.steps {
+  counter-reset: step;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+.steps li {
+  counter-increment: step;
+  position: relative;
+  padding: 1.5rem 1.5rem 1.5rem 4.25rem;
+  background: var(--plum);
+  border-radius: var(--radius-sm);
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 1.25rem;
+  top: 1.3rem;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--ink);
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+}
+.steps strong { display: block; color: var(--white); margin-bottom: 0.2rem; }
+.steps p { margin: 0; font-size: 0.975rem; }
+
+/* ---------- Fees ---------- */
+
+.fees {
+  display: grid;
+  gap: 1.5rem 3rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  align-items: center;
+}
+.fee-figure { font-size: clamp(3rem, 2.2rem + 3vw, 4.5rem); line-height: 1; color: var(--gold); margin-bottom: 0.4rem; }
+.fee-note { color: var(--lilac); }
+
+/* ---------- Testimonials ---------- */
+
+.quotes {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  margin: 0;
+  padding: 0;
+}
+.quotes figure {
+  margin: 0;
+  padding: 1.75rem;
+  border-left: 3px solid var(--gold);
+  background: linear-gradient(90deg, rgba(82, 60, 125, 0.6), rgba(82, 60, 125, 0));
+}
+.quotes blockquote { margin: 0 0 1rem; font-size: 1.075rem; color: var(--white); }
+.quotes figcaption { color: var(--lilac); font-weight: 600; }
+
+/* ---------- FAQ (native details/summary, no JS) ---------- */
+
+.faq { max-width: 50rem; }
+.faq details {
+  border-bottom: 1px solid rgba(168, 151, 214, 0.35);
+}
+.faq details:first-of-type { border-top: 1px solid rgba(168, 151, 214, 0.35); }
+.faq summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 1.2rem;
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--white);
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: "";
+  flex: none;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background:
+    linear-gradient(var(--ink), var(--ink)) center / 10px 2px no-repeat,
+    linear-gradient(var(--ink), var(--ink)) center / 2px 10px no-repeat,
+    var(--gold);
+  transition: transform 0.2s ease;
+}
+.faq details[open] summary::after {
+  background:
+    linear-gradient(var(--ink), var(--ink)) center / 10px 2px no-repeat,
+    var(--gold);
+}
+.faq details > div { padding-bottom: 1.25rem; }
+.faq details > div p:last-child { margin-bottom: 0; }
+
+/* ---------- Bullet lists in prose ---------- */
+
+.ticks { list-style: none; padding: 0; margin: 0 0 1.25rem; }
+.ticks li { position: relative; padding-left: 1.6rem; margin-bottom: 0.55rem; max-width: var(--measure); }
+.ticks li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+/* ---------- Join band + footer ---------- */
+
+.join-band {
+  background: var(--gold);
+  color: var(--ink);
+  padding-block: clamp(3rem, 7vw, 5rem);
+}
+.join-band h2 { color: var(--ink); max-width: 18ch; }
+.join-band p { color: var(--ink); }
+.join-band .btn--gold { background: var(--ink); color: var(--gold); }
+.join-band .btn--gold:hover { background: var(--night); }
+.join-band .btn--ghost { color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.join-band a:not(.btn) { color: var(--ink); }
+.join-band :focus-visible { outline-color: var(--ink); }
+
+.site-footer {
+  padding-block: clamp(3rem, 6vw, 4.5rem) 2.5rem;
+  color: var(--lilac);
+  font-size: 0.975rem;
+}
+.footer-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  margin-bottom: 2.5rem;
+}
+.site-footer h2 { font-size: 1.05rem; margin-bottom: 0.75rem; }
+.site-footer ul { list-style: none; margin: 0; padding: 0; }
+.site-footer li { margin-bottom: 0.45rem; }
+.site-footer a { color: var(--mist); }
+.site-footer .small { max-width: none; font-size: 0.875rem; border-top: 1px solid rgba(168, 151, 214, 0.25); padding-top: 1.5rem; }
+
+.breadcrumb { font-size: 0.925rem; margin-bottom: 1.25rem; color: var(--lilac); }
+.breadcrumb a { color: var(--mist); }
+
+/* ---------- Prices table + membership ---------- */
+
+.prices {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5rem 0 1.5rem;
+  font-size: 1.05rem;
+}
+.prices caption {
+  text-align: left;
+  color: var(--lilac);
+  padding-bottom: 0.75rem;
+}
+.prices th,
+.prices td {
+  text-align: left;
+  padding: 0.9rem 1rem 0.9rem 0;
+  border-bottom: 1px solid rgba(168, 151, 214, 0.3);
+  vertical-align: top;
+}
+.prices thead th { color: var(--lilac); font-weight: 600; font-size: 0.95rem; }
+.prices tbody th { color: var(--white); font-weight: 700; }
+.prices tbody th span { display: block; font-weight: 400; color: var(--lilac); font-size: 0.925rem; }
+.prices td { font-size: 1.35rem; color: var(--gold); white-space: nowrap; }
+.prices td + td { color: var(--white); }
+
+.membership {
+  display: grid;
+  gap: 1.5rem 3rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+}
+.membership .ticks { margin: 0; }
+.fee-figure span { font-size: 0.4em; color: var(--mist); font-weight: 600; }
+.hero .breadcrumb { margin-inline: auto; }
+
+/* ---------- Footer brand ---------- */
+.site-footer { position: relative; overflow: hidden; }
+.site-footer .wrap { position: relative; z-index: 1; }
+.footer-badge { height: 4.5rem; width: auto; margin-bottom: 1rem; }
+.footer-ghost {
+  position: absolute;
+  right: -4rem;
+  top: -3rem;
+  height: 130%;
+  width: auto;
+  opacity: 0.22;
+  pointer-events: none;
+}
+
+/* ---------- Photo gallery ---------- */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: clamp(9rem, 14vw, 13rem);
+  gap: 0.75rem;
+}
+.gallery figure { margin: 0; overflow: hidden; border-radius: var(--radius-sm); background: var(--plum); }
+.gallery img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+.gallery .tall { grid-row: span 2; }
+.gallery .feature { grid-column: span 2; grid-row: span 2; }
+.gallery .wide { grid-column: span 2; }
+@media (max-width: 40rem) {
+  .gallery { grid-template-columns: repeat(2, 1fr); gap: 0.5rem; grid-auto-rows: 9rem; }
+}
+
+/* ---------- Kit showcase ---------- */
+.kit-panel {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+  padding: clamp(2rem, 5vw, 4rem);
+  border-radius: var(--radius-lg);
+  background: var(--plum);
+  isolation: isolate;
+}
+/* organic swirl behind the shirts, echoing the hero */
+.kit-panel::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: -12%;
+  top: -20%;
+  width: 70%;
+  height: 140%;
+  border-radius: 38% 62% 55% 45% / 48% 40% 60% 52%;
+  background: #65499c;
+}
+.kit-stage {
+  position: relative;
+  aspect-ratio: 5 / 4;
+}
+.kit-stage img {
+  position: absolute;
+  width: 62%;
+  height: auto;
+}
+/* stylised shadows: a hard offset silhouette plus a soft lift */
+.kit-back {
+  right: 2%;
+  top: 2%;
+  transform: rotate(7deg);
+  filter: drop-shadow(-10px 12px 0 rgba(36, 25, 56, 0.55)) drop-shadow(0 24px 30px rgba(20, 12, 36, 0.45));
+}
+.kit-front {
+  left: 2%;
+  bottom: 0;
+  transform: rotate(-5deg);
+  filter: drop-shadow(14px 14px 0 rgba(36, 25, 56, 0.8)) drop-shadow(0 30px 36px rgba(20, 12, 36, 0.55));
+}
+.kit-copy h2 { max-width: 14ch; }
