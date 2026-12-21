@@ -640,3 +640,69 @@ address { font-style: normal; font-size: 1.125rem; color: var(--white); margin-b
   filter: drop-shadow(14px 14px 0 rgba(36, 25, 56, 0.8)) drop-shadow(0 30px 36px rgba(20, 12, 36, 0.55));
 }
 .kit-copy h2 { max-width: 14ch; }
+
+/* ==========================================================================
+   Scroll-in animation
+   Pure CSS, using scroll-driven animations: no JavaScript and nothing extra
+   to download. Browsers that don't support it (and visitors who prefer
+   reduced motion) simply see everything in place straight away.
+   Anything already on screen when the page loads is shown fully.
+   ========================================================================== */
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .section-head,
+    .day,
+    .story,
+    .steps li,
+    .panel,
+    .prices tbody tr,
+    .whats-on li,
+    .quotes figure,
+    .faq details,
+    .venue > *,
+    .team-count,
+    .kit-copy,
+    .join-band h2,
+    .join-band .lead {
+      animation: rise-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+    }
+
+    .gallery figure {
+      animation: settle-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+
+    .kit-front {
+      animation: kit-front-in linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 40%;
+    }
+    .kit-back {
+      animation: kit-back-in linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 40%;
+    }
+  }
+}
+
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(1.5rem); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes settle-in {
+  from { opacity: 0; transform: scale(0.94); }
+  to   { opacity: 1; transform: none; }
+}
+/* the shirts swing into their resting angles */
+@keyframes kit-front-in {
+  from { opacity: 0; transform: translateY(2rem) rotate(-12deg); }
+  to   { opacity: 1; transform: rotate(-5deg); }
+}
+@keyframes kit-back-in {
+  from { opacity: 0; transform: translateX(2rem) rotate(14deg); }
+  to   { opacity: 1; transform: rotate(7deg); }
+}
